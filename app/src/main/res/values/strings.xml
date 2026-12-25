@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwiftCam</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="shutter_auto">AUTO</string>
+    <string name="shutter_fast">FAST</string>
+    <string name="shutter_pro">PRO</string>
+    <string name="settings_title">SwiftCam Settings</string>
+    <string name="perm_camera_needed">Camera permission is needed to capture photos and video.</string>
+    <string name="perm_grant">Grant Access</string>
+    <string name="hdr_badge">HDR</string>
+</resources>
